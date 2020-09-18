@@ -88,7 +88,7 @@ Criteria for adding project/mod link:
 
 ## Modifications I haven't seen in the wild/made a fuss of but are possible
 
-[Internal Bluetooth (BDC) to USB port - aliexpress](https://www.aliexpress.com/item/32994301909.html?src=bing&albslr=230687186&isdl=y]
+[Internal Bluetooth or BDC to USB port - aliexpress](https://www.aliexpress.com/item/32994301909.html?src=bing&albslr=230687186&isdl=y]
 
 *Wiring of LCD main connector to mainboard for webcam/USB*
 
