@@ -1,4 +1,4 @@
-Mod1
+[Main](https://github.com/FlatlineDix/thinkpad-mods/wiki/main)
 
 Mod2
 
