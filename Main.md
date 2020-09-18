@@ -5,6 +5,7 @@ My name is FlatlineDix (sometimes) and this is the preliminary/beta wiki I've be
 The goal of this wiki is to archive, curate, and document many Thinkpad mods that are on the internet. Many are stored on site aggregators (hackaday, reddit, imgur gallery) - so the hope at one point is to archive them all and discuss new possible modifications.
 
 Discussions if the Wiki should be a static GitHub page using Jekyll or some other type of static-compilation type will be considered.
+I'd like if this repo was used for Thinkpad oriented scripts (I have several but I should attempt to make them POSIX shell compliant instead of being Bash-ized). Another branch perhaps with high resolution motherboard shots, chassis models, etc...
 
 As of now, I'm simply going to link to the projects on remote sites / aggregators (I have a bookmark folder with many links).
 
