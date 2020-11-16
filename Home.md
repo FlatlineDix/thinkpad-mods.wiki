@@ -120,3 +120,7 @@ Replacing the internal dedicated Bluetooth module in the BDC slot in many Thinkp
 
 <https://www.reddit.com/r/thinkpad> The /r/thinkpad sub-reddit, surprisingly good aggregation of enthusiasts along with mods
 
+---
+
+### Test
+![One of the formerly best brands in the biz](https://wallpapercave.com/wp/B2PlzyY.jpg)
